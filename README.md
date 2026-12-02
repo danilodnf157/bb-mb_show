@@ -13,6 +13,7 @@ O acervo completo (todas as faixas em 320 kbps) fica em [bb-mb_files](https://gi
 | `aviso-aos-navegantes.mp3` | Aviso aos Navegantes (Elis Regina) |
 | `maria-maria.mp3` | Maria, Maria (ao vivo, estreia Redescobrir 2) |
 | `lanca-perfume.mp3` | Lança Perfume (ao vivo, Redescobrir 2) |
+| `o-bebado-e-a-equilibrista.mp3` | O Bêbado e a Equilibrista (ao vivo, DVD Redescobrir) |
 
 ## Imagens
 
@@ -24,3 +25,4 @@ O acervo completo (todas as faixas em 320 kbps) fica em [bb-mb_files](https://gi
 | `foto-divulgacao.png` | Foto de divulgação da artista |
 | `maria-maria.png` | Capa da faixa "Maria, Maria" (Clube da Esquina 2, original de Milton) |
 | `lanca-perfume.png` | Capa da faixa "Lança Perfume" (álbum Rita Lee, 1980, original) |
+| `o-bebado-e-a-equilibrista.png` | Capa da faixa "O Bêbado e a Equilibrista" (álbum Essa Mulher, Elis Regina, 1979, original) |
