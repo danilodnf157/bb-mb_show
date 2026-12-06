@@ -23,6 +23,6 @@ O acervo completo (todas as faixas em 320 kbps) fica em [bb-mb_files](https://gi
 | `capa-amor-e-musica.png` | Capa do álbum "Amor e Música" |
 | `capa-coracao-a-batucar.png` | Capa do álbum "Coração a Batucar" |
 | `foto-divulgacao.png` | Foto de divulgação da artista |
-| `maria-maria.png` | Capa do álbum "Saudade do Brasil" (Elis Regina, 1980), que tem "Maria, Maria" |
+| `maria-maria.png` | Capa do álbum "Redescobrir" (Maria Rita, 2012) |
 | `lanca-perfume.png` | Capa da faixa "Lança Perfume" (álbum Rita Lee, 1980, original) |
 | `o-bebado-e-a-equilibrista.png` | Capa da faixa "O Bêbado e a Equilibrista" (álbum Essa Mulher, Elis Regina, 1979, original) |
